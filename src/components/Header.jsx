@@ -13,6 +13,8 @@ const Header = () => {
                     <div className='flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600 text-white shadow-sm'>
                         <span className='text-xl leading-none'>🚻</span>
                     </div>
+                    <div className='text-xs font-bold tracking-tight'>
+                        seoul </div>
                     <div className='text-xs font-bold tracking-tight'>public restroom </div>
                 </NavLink>
                 <nav className='flex w-full pag-1 lg:flex-col lg:gap-2'>
