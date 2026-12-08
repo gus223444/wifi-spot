@@ -11,14 +11,9 @@ const Header = () => {
             <div className='flex h-full items-center px-2 lg:flex-col lg:items-stretch lg:px-3 lg:py-5'>
                 <NavLink to="/map" className='mb-8 hidden flex-col items-center gap-1 lg:flex'>
                     <div className='flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600 text-white shadow-sm'>
-                        <svg viewBox="0 0 24 24" className='h-5 w-5' fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round">
-                            <path d="M2 8.5a15 15 0 0 1 20 0" />
-                            <path d="M5.5 12.5a10 10 0 0 1 13 0" />
-                            <path d="M9 16.3a5 5 0 0 1 6 0" />
-                            <circle cx="12" cy="20" r="1" fill="currentColor" />
-                        </svg>
+                        <span className='text-xl leading-none'>🚻</span>
                     </div>
-                    <div className='text-xs font-bold tracking-tight'>Wifi Spot</div>
+                    <div className='text-xs font-bold tracking-tight'>public restroom </div>
                 </NavLink>
                 <nav className='flex w-full pag-1 lg:flex-col lg:gap-2'>
                     <NavLink to="/map"
