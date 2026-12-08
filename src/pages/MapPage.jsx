@@ -59,11 +59,17 @@ const MapPage = () => {
                                     {item.addr_new}
                                 </div>
                                 <div className='mt-2 flex flex-wrap items-center gap-1.5 text-[11px]'>
-                                    {item.category && (
-                                        <span className='rounded-md bg-slate-100 px-1.5 py-0.5 text-slate-600'>{item.category}</span>
+                                    {item.coord_y && (
+                                        <span className='rounded-md bg-slate-100 px-1.5 py-0.5 text-slate-600'>{item.coord_y} / {item.coord_x}</span>
                                     )}
-                                    {item.phone && (
-                                        <span className='rounded-md bg-slate-100 px-1.5 py-0.5 text-slate-600'>{item.phone}</span>
+                                    {item.value_02 && (
+                                        <span className='rounded-md bg-slate-100 px-1.5 py-0.5 text-slate-600'>{item.value_02}</span>
+                                    )}
+                                    {item.value_04 && (
+                                        <span className='rounded-md bg-slate-100 px-1.5 py-0.5 text-slate-600'>화장실 현황: {item.value_04}</span>
+                                    )}
+                                    {item.value_05 && (
+                                        <span className='rounded-md bg-slate-100 px-1.5 py-0.5 text-slate-600'>장애인 화장실 현황: {item.value_05}</span>
                                     )}
                                 </div>
 
