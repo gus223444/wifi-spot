@@ -18,13 +18,15 @@ const FavoritesPage = () => {
 
                         <p className='text-slate-500 mt-1 text-xs'>
                             도로명) {f.addr_new}
-                            </p>
-                            <p className='text-slate-500 mt-1 text-xs'>
+                        </p>
+                        <p className='text-slate-500 mt-1 text-xs'>
                             지번) {f.addr_old}
                         </p>
-                        <Link to="/map" state={{ selectedSpot: f }} className=  'flex content bg-gray-200 text-gray-500 mt-8  justify-center p-2 rounded-xl hover:bg-gray-300'>지도에서 보기 ➡️</Link>
+                        <p className='text-slate-500 mt-1 text-xs'>
+                            {f.tel_no}
+                            </p>
+                        <Link to="/map" state={{ selectedSpot: f }} className='flex content bg-gray-200 text-gray-500 mt-8  justify-center p-2 rounded-xl hover:bg-gray-300'>지도에서 보기 ➡️</Link>
                         <button onClick={() => remove(f)} className='relative left-120 bottom-30 cursor-pointer hover:bg-rose-100 p-1 rounded-xl'>❤</button>
-
                     </li>
                 ))}
             </ul>
