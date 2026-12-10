@@ -2,7 +2,7 @@ import React from 'react'
 
 const AboutPage = () => {
     return (
-        <div className="mx-auto max-w-3xl rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
+        <div className="mx-auto max-w-6xl rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
             <h1 className="text-xl font-bold">About</h1>
             <p className="mt-2 text-sm leading-relaxed text-slate-600">
                 seoul public restroom은 서울시 공중화장실 위치를 지도에서 찾을 수 있는 서비스입니다.
