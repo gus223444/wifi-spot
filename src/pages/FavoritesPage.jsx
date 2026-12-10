@@ -11,12 +11,12 @@ const FavoritesPage = () => {
             <ul>
 
                 {favorites.map((f, i) => (
-                    <li key={i} className=''>
-                        <div>
+                    <li key={i} className='bg-white p-5 '>
+                        <div className='font-bold'>
                             {f.conts_name}
                         </div>
 
-                        <p>
+                        <p className='text-slate-500'>
                             도로명) {f.addr_new}<br/>
                             지번) {f.addr_old}
                         </p>

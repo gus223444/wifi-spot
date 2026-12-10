@@ -121,5 +121,5 @@ const MapView = ({ selectedSpot, spots = [] }) => {
 }
 
 export const getDirectionUrl = (spot) =>
-    `https://map.kakao.com/link/to/${encodeURIComponent(spot.name)},${spot.lat},${spot.lng}`
+    `https://map.kakao.com/link/to/${encodeURIComponent(spot.conts_name)},${spot.coord_y},${spot.coord_x}`
 export default MapView
