@@ -3,16 +3,18 @@ import useKakaoLoader from '../hooks/useKakaoLoader'
 import { useFavoritesContext } from '../contexts/FavoritesContext'
 
 const makeInfoHtml = (spot, fav) => `
-        <div class="p-2 pb-6 min-w-[160px]">
-                    <div class="font-semibold text-sm">
-                    ${fav ? '❤' : '♡'}
-                    ${spot.conts_name}</div>
-                    <div class="text-xs text-slate-500 mt-1">${'도로명)'} ${spot.addr_new || '-'}</div>
-                    <div class="text-xs text-slate-500 mt-1">${'지번)'} ${spot.addr_new || '-'}</div>
-                    <div class="text-xs text-slate-500 mt-1">${spot.tel_no || '-'}</div>
-                </div>
+<div class="p-2 pb-7 min-w-[160px]">
+<div class="font-semibold text-sm">
+${fav ? '❤' : '♡'}
+${spot.conts_name}</div>
+<div class="text-xs text-slate-500 mt-1">${'도로명)'} ${spot.addr_new || '-'}</div>
+<div class="text-xs text-slate-500 mt-1">${'지번)'} ${spot.addr_old || '-'}</div>
+<div class="text-xs text-slate-500" mt-1>${spot.tel_no || '-'}</div>
+<a href=${getDirectionUrl(spot)} target="_blank" rel="noreferror"  class="mt-2 inline-block rounded bg-yellow-300 px-2 py-0.5 text-xs font-semibold text-slate-900">
+길찾기
+</a>
+</div>
 `
-
 const MapView = ({ selectedSpot, spots = [] }) => {
     const { isFavorite } = useFavoritesContext()
     const mapRef = useRef(null)
@@ -118,4 +120,6 @@ const MapView = ({ selectedSpot, spots = [] }) => {
     )
 }
 
+export const getDirectionUrl = (spot) =>
+    `https://map.kakao.com/link/to/${encodeURIComponent(spot.name)},${spot.lat},${spot.lng}`
 export default MapView
