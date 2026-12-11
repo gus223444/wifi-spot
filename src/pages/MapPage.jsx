@@ -96,7 +96,7 @@ const MapPage = () => {
                                 ? 'border-blue-500 bg-blue-50/60 ring-2 ring-blue-500/20'
                                 : 'border-slate-200 hover:border-slate-300 hover:bg-slate-50'
                                 }`}>
-                            <div className='min-w-0'>
+                            <div className='min-w-0' >
                                 <div className='truncate text-sm font-semibold'>
                                     {item.conts_name}
                                 </div>
@@ -117,7 +117,7 @@ const MapPage = () => {
                                         <span className='rounded-md bg-slate-100 px-1.5 py-0.5 text-slate-600'>화장실 현황: {item.value_04}</span>
                                     )}
                                     {item.value_05 && (
-                                        <span className='rounded-md bg-slate-100 px-1.5 py-0.5 text-slate-600'>장애인 화장실 현황: {item.value_05}</span>
+                                        <span className='rounded-md bg-slate-100 px-1.5 py-0.5 text-slate-600'>장애인 화장실 현황:{item.value_05}</span>
                                     )}
                                 </div>
 
