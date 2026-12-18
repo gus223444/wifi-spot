@@ -11,7 +11,7 @@ const FavoritesPage = () => {
             <ul className='grid grid-cols-2 grid-rows-1 gap-10 mt-5 '>
 
                 {favorites.map((f, i) => (
-                    <li key={i} className='bg-white p-5 rounded-xl hover:bg-indigo-50 '>
+                    <li key={i} className='bg-white p-5 rounded-xl hover:bg-indigo-100 '>
                         <div className='font-bold mt-1'>
                             {f.conts_name}
                         </div>
